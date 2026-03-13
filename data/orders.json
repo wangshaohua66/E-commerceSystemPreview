@@ -1,0 +1,25 @@
+{
+  "alice": [
+    {
+      "orderId": "BE5B51B6",
+      "username": "alice",
+      "orderTime": "2026-03-13T17:06:21.05418",
+      "status": "CANCELLED",
+      "totalAmount": 10492.0,
+      "items": [
+        {
+          "productId": "P001",
+          "productName": "手机",
+          "price": 2999.0,
+          "quantity": 3
+        },
+        {
+          "productId": "P002",
+          "productName": "耳机",
+          "price": 299.0,
+          "quantity": 5
+        }
+      ]
+    }
+  ]
+}
