@@ -1,0 +1,116 @@
+-------------------------------------------------------------------------------
+Test set: com.ecommerce.service.CartServiceTest
+-------------------------------------------------------------------------------
+Tests run: 14, Failures: 0, Errors: 14, Skipped: 0, Time elapsed: 0.056 s <<< FAILURE! -- in com.ecommerce.service.CartServiceTest
+com.ecommerce.service.CartServiceTest.testAddToCartNotLoggedIn -- Time elapsed: 0.006 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testAddToCartAccumulate -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testUpdateCartItemQuantitySuccess -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testAddToCartSuccess -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testClearCart -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testUpdateCartItemQuantityInsufficientStock -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testRemoveFromCartNotInCart -- Time elapsed: 0.002 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testUpdateCartItemQuantityRemove -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testRemoveFromCart -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testCartTotalAmount -- Time elapsed: 0.005 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testAddToCartProductNotFound -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testAddToCartInsufficientStock -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testUpdateCartItemQuantityNotInCart -- Time elapsed: 0.002 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.CartServiceTest.testAddToCartAccumulateInsufficientStock -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.CartServiceTest.setUp(CartServiceTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+

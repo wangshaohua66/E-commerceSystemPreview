@@ -1,0 +1,5 @@
+com/ecommerce/service/ProductServiceTest.class
+com/ecommerce/service/UserServiceTest.class
+com/ecommerce/service/OrderServiceTest.class
+com/ecommerce/integration/IntegrationTest.class
+com/ecommerce/service/CartServiceTest.class
