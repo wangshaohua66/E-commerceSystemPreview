@@ -1,0 +1,100 @@
+-------------------------------------------------------------------------------
+Test set: com.ecommerce.service.OrderServiceTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 0, Errors: 12, Skipped: 0, Time elapsed: 0.051 s <<< FAILURE! -- in com.ecommerce.service.OrderServiceTest
+com.ecommerce.service.OrderServiceTest.testCreateOrderInsufficientStock -- Time elapsed: 0.005 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testGetUserOrders -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testOrderUniqueId -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCreateOrderSuccess -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCancelOrderRestoreStock -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCreateOrderStockDeduction -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCreateOrderEmptyCart -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCancelOrderNotFound -- Time elapsed: 0.002 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCancelOrderAlreadyCancelled -- Time elapsed: 0.003 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testOrderNotLoggedIn -- Time elapsed: 0.005 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCancelOrderSuccess -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.OrderServiceTest.testCreateOrderCartCleared -- Time elapsed: 0.004 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.OrderServiceTest.setUp(OrderServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+

@@ -1,0 +1,53 @@
+-------------------------------------------------------------------------------
+Test set: com.ecommerce.service.UserServiceTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 1, Errors: 4, Skipped: 0, Time elapsed: 0.049 s <<< FAILURE! -- in com.ecommerce.service.UserServiceTest
+com.ecommerce.service.UserServiceTest.testLoginFailWrongPassword -- Time elapsed: 0.006 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.UserServiceTest.testLoginFailWrongPassword(UserServiceTest.java:72)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.UserServiceTest.testRegisterDuplicateUsername -- Time elapsed: 0.006 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.UserServiceTest.testRegisterDuplicateUsername(UserServiceTest.java:48)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.UserServiceTest.testLogout -- Time elapsed: 0.006 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.UserServiceTest.testLogout(UserServiceTest.java:80)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.UserServiceTest.testPasswordHash -- Time elapsed: 0.005 s <<< ERROR!
+com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: user1
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.UserServiceTest.testPasswordHash(UserServiceTest.java:92)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.ecommerce.service.UserServiceTest.testRegisterSuccess -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Unexpected exception thrown: com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertDoesNotThrow.createAssertionFailedError(AssertDoesNotThrow.java:84)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:53)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:36)
+	at org.junit.jupiter.api.Assertions.assertDoesNotThrow(Assertions.java:3164)
+	at com.ecommerce.service.UserServiceTest.testRegisterSuccess(UserServiceTest.java:41)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: com.ecommerce.exception.UserAlreadyExistsException: 用户名已存在: testuser
+	at com.ecommerce.service.UserService.register(UserService.java:25)
+	at com.ecommerce.service.UserServiceTest.lambda$testRegisterSuccess$0(UserServiceTest.java:41)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:49)
+	... 6 more
+

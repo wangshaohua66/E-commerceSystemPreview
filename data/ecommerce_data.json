@@ -1,0 +1,109 @@
+{
+  "users" : {
+    "bob" : {
+      "username" : "bob",
+      "passwordHash" : "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8"
+    },
+    "alice" : {
+      "username" : "alice",
+      "passwordHash" : "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3"
+    },
+    "user1" : {
+      "username" : "user1",
+      "passwordHash" : "e6c3da5b206634d7f3f3586d747ffdb36b5c675757b380c6a5fe5c570c714349"
+    },
+    "user2" : {
+      "username" : "user2",
+      "passwordHash" : "1ba3d16e9881959f8c9a9762854f72c6e6321cdd44358a10a4e939033117eab9"
+    },
+    "testuser" : {
+      "username" : "testuser",
+      "passwordHash" : "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+    }
+  },
+  "products" : {
+    "P001" : {
+      "id" : "P001",
+      "name" : "手机",
+      "price" : 2999.00,
+      "stock" : 0
+    },
+    "P003" : {
+      "id" : "P003",
+      "name" : "充电器",
+      "price" : 59.00,
+      "stock" : 0
+    },
+    "P002" : {
+      "id" : "P002",
+      "name" : "耳机",
+      "price" : 299.00,
+      "stock" : -5
+    }
+  },
+  "carts" : {
+    "bob" : {
+      "username" : "bob",
+      "items" : [ ]
+    },
+    "alice" : {
+      "username" : "alice",
+      "items" : [ ]
+    },
+    "user1" : {
+      "username" : "user1",
+      "items" : [ ]
+    },
+    "user2" : {
+      "username" : "user2",
+      "items" : [ {
+        "productId" : "P003",
+        "productName" : "充电器",
+        "price" : 59.00,
+        "quantity" : 1
+      } ]
+    }
+  },
+  "orders" : [ {
+    "orderId" : "ORD40509816",
+    "username" : "bob",
+    "items" : [ {
+      "productId" : "P001",
+      "productName" : "手机",
+      "price" : 2999.00,
+      "quantity" : 2
+    } ],
+    "totalAmount" : 5998.00,
+    "status" : "PENDING",
+    "createTime" : "2026-03-13T17:37:00.945874"
+  }, {
+    "orderId" : "ORD3CB8870B",
+    "username" : "alice",
+    "items" : [ {
+      "productId" : "P001",
+      "productName" : "手机",
+      "price" : 2999.00,
+      "quantity" : 3
+    }, {
+      "productId" : "P002",
+      "productName" : "耳机",
+      "price" : 299.00,
+      "quantity" : 5
+    } ],
+    "totalAmount" : 10492.00,
+    "status" : "PENDING",
+    "createTime" : "2026-03-13T17:37:01.011099"
+  }, {
+    "orderId" : "ORD69478AFE",
+    "username" : "user1",
+    "items" : [ {
+      "productId" : "P003",
+      "productName" : "充电器",
+      "price" : 59.00,
+      "quantity" : 1
+    } ],
+    "totalAmount" : 59.00,
+    "status" : "PENDING",
+    "createTime" : "2026-03-13T17:37:01.025514"
+  } ]
+}
