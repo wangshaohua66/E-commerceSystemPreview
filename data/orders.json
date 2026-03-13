@@ -1,0 +1,23 @@
+{
+  "ORD177339395499445E3": {
+    "orderId": "ORD177339395499445E3",
+    "username": "alice",
+    "orderTime": "2026-03-13T17:25:54.996016",
+    "status": "CANCELLED",
+    "totalPrice": 10492.00,
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "手机",
+        "unitPrice": 2999.00,
+        "quantity": 3
+      },
+      {
+        "productId": "P002",
+        "productName": "耳机",
+        "unitPrice": 299.00,
+        "quantity": 5
+      }
+    ]
+  }
+}
