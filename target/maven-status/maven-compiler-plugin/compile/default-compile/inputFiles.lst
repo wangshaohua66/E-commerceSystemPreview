@@ -1,0 +1,16 @@
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/dao/OrderDAO.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/dao/UserDAO.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/dao/FileStorage.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/service/CartService.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/model/Order.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/model/User.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/model/Product.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/service/OrderService.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/dao/LocalDateTimeAdapter.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/dao/CartDAO.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/service/ProductService.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/dao/ProductDAO.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/model/CartItem.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/model/OrderItem.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/Main.java
+/Users/paul/TraeWorkSpace/ECS1/src/main/java/com/ecommerce/service/UserService.java

@@ -1,0 +1,20 @@
+{
+  "P001": {
+    "productId": "P001",
+    "name": "手机",
+    "price": 2999.0,
+    "stock": 10
+  },
+  "P003": {
+    "productId": "P003",
+    "name": "充电器",
+    "price": 59.0,
+    "stock": 0
+  },
+  "P002": {
+    "productId": "P002",
+    "name": "耳机",
+    "price": 299.0,
+    "stock": 5
+  }
+}
